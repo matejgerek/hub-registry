@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/matejgerek/hub/main/schema/hub-registry-1.schema.json",
+  "schema": "hub-registry/1",
+  "name": "Matej's apps",
+  "signers": {
+    "personal": "certificate leaf = H\"6574B5A313F37E7FEFC6DC1A26718094CB541ADA\""
+  },
+  "apps": [
+    {
+      "id": "com.matejgerek.hub",
+      "manifest": "https://github.com/matejgerek/hub/releases/latest/download/manifest.json",
+      "signer": "personal"
+    }
+  ]
+}
