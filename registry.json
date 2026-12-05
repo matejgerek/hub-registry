@@ -20,6 +20,11 @@
       "id": "local.tonal.eq",
       "manifest": "https://github.com/matejgerek/tonal/releases/latest/download/manifest.json",
       "signer": "personal"
+    },
+    {
+      "id": "com.matejgerek.deck",
+      "manifest": "https://github.com/matejgerek/deck/releases/latest/download/manifest.json",
+      "signer": "personal"
     }
   ]
 }
